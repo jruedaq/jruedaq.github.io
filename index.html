@@ -99,7 +99,7 @@
           { "@type": "Language", "name": "Español", "alternateName": "es" },
           { "@type": "Language", "name": "English", "alternateName": "en" }
         ],
-        "knowsAbout": ["PHP", "Laravel", "Flutter", "Docker", "Docker Swarm", "Amazon Web Services", "Microsoft Azure", "DigitalOcean", "Linux", "MySQL", "PostgreSQL", "n8n", "REST APIs", "DevOps", "Claude Code", "Codex", "Antigravity", "GitHub Copilot"],
+        "knowsAbout": ["PHP", "Laravel", "Flutter", "Docker", "Docker Swarm", "Amazon Web Services", "Microsoft Azure", "DigitalOcean", "Linux", "Bash", "MySQL", "PostgreSQL", "SQL Server", "React", "n8n", "REST APIs", "DevOps", "Seguridad informática", "Claude Code", "Codex", "Antigravity", "GitHub Copilot"],
         "alumniOf": [
           {
             "@type": "CollegeOrUniversity",
@@ -916,7 +916,7 @@
       </div>
       <div class="stack-row">
         <dt>Frontend</dt>
-        <dd><ul class="chips"><li class="chip">HTML5 / CSS3</li><li class="chip">Tailwind CSS</li><li class="chip">Livewire</li><li class="chip">Bootstrap</li><li class="chip">JavaScript</li></ul></dd>
+        <dd><ul class="chips"><li class="chip">HTML5 / CSS3</li><li class="chip">Tailwind CSS</li><li class="chip">Livewire</li><li class="chip">Bootstrap</li><li class="chip">JavaScript</li><li class="chip">React</li></ul></dd>
       </div>
       <div class="stack-row">
         <dt data-i18n="skills.mobile">Móvil</dt>
@@ -924,11 +924,15 @@
       </div>
       <div class="stack-row">
         <dt data-i18n="skills.cloud">Nube y DevOps</dt>
-        <dd><ul class="chips"><li class="chip chip--core">Docker</li><li class="chip chip--core">AWS</li><li class="chip chip--core">Azure</li><li class="chip">Docker Swarm</li><li class="chip">Linux / Ubuntu</li><li class="chip">GitHub Actions</li><li class="chip">DigitalOcean</li><li class="chip">GCP</li><li class="chip">Nginx</li><li class="chip">n8n</li><li class="chip">Proxmox VE</li></ul></dd>
+        <dd><ul class="chips"><li class="chip chip--core">Docker</li><li class="chip chip--core">AWS</li><li class="chip chip--core">Azure</li><li class="chip">Docker Swarm</li><li class="chip">Linux / Ubuntu</li><li class="chip">Bash</li><li class="chip">GitHub Actions</li><li class="chip">DigitalOcean</li><li class="chip">GCP</li><li class="chip">Nginx</li><li class="chip">n8n</li><li class="chip">Proxmox VE</li></ul></dd>
       </div>
       <div class="stack-row">
         <dt data-i18n="skills.db">Bases de datos</dt>
-        <dd><ul class="chips"><li class="chip">MySQL</li><li class="chip">PostgreSQL</li><li class="chip">MongoDB</li></ul></dd>
+        <dd><ul class="chips"><li class="chip">MySQL</li><li class="chip">PostgreSQL</li><li class="chip">SQL Server</li><li class="chip">MongoDB</li></ul></dd>
+      </div>
+      <div class="stack-row">
+        <dt data-i18n="skills.security">Seguridad</dt>
+        <dd><ul class="chips"><li class="chip">OWASP</li><li class="chip">Nmap</li><li class="chip">Burp Suite</li><li class="chip">Metasploit</li><li class="chip">Wireshark</li></ul></dd>
       </div>
       <div class="stack-row">
         <dt data-i18n="skills.ai">Asistentes IA</dt>
@@ -1068,6 +1072,7 @@
       'skills.mobile':  'Móvil',
       'skills.cloud':   'Nube y DevOps',
       'skills.db':      'Bases de datos',
+      'skills.security': 'Seguridad',
       'skills.ai':      'Asistentes IA',
       'about.title':    'Sobre mí',
       'about.p1':       'Soy <strong>Ingeniero de Sistemas</strong> y llevo más de 7 años desarrollando y operando software en producción para empresas y organizaciones sociales en Colombia.',
@@ -1144,6 +1149,7 @@
       'skills.mobile':  'Mobile',
       'skills.cloud':   'Cloud & DevOps',
       'skills.db':      'Databases',
+      'skills.security': 'Security',
       'skills.ai':      'AI assistants',
       'about.title':    'About me',
       'about.p1':       'I\'m a <strong>Systems Engineer</strong> with 7+ years building and running production software for companies and social organizations in Colombia.',
@@ -1257,7 +1263,8 @@
                  ['agente-finanzas', 'agente de IA con n8n y la API de un LLM']],
       projectsMore: 'ver la sección de proyectos ↓',
       stack: [['backend', 'php · laravel · go · java · python · node.js'], ['móvil', 'flutter · kotlin · swift'],
-              ['nube y devops', 'docker · swarm · aws · azure · digitalocean'], ['datos', 'mysql · postgresql · mongodb'],
+              ['nube y devops', 'docker · swarm · aws · azure · digitalocean'], ['datos', 'mysql · postgresql · sql server · mongodb'],
+              ['seguridad', 'owasp · nmap · burp suite · metasploit · wireshark'],
               ['asistentes ia', 'claude code · codex · antigravity · copilot']],
       experience: [['dic 2023 – hoy', 'líder área de sistemas · partners colombia'],
                    ['feb 2023 – hoy', 'desarrollador de plataformas · volver a la gente'],
@@ -1279,7 +1286,8 @@
                  ['finance-agent', 'AI agent built with n8n and an LLM API']],
       projectsMore: 'see the projects section ↓',
       stack: [['backend', 'php · laravel · go · java · python · node.js'], ['mobile', 'flutter · kotlin · swift'],
-              ['cloud & devops', 'docker · swarm · aws · azure · digitalocean'], ['data', 'mysql · postgresql · mongodb'],
+              ['cloud & devops', 'docker · swarm · aws · azure · digitalocean'], ['data', 'mysql · postgresql · sql server · mongodb'],
+              ['security', 'owasp · nmap · burp suite · metasploit · wireshark'],
               ['ai assistants', 'claude code · codex · antigravity · copilot']],
       experience: [['Dec 2023 – now', 'systems department lead · partners colombia'],
                    ['Feb 2023 – now', 'platform developer · volver a la gente'],

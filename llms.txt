@@ -27,10 +27,11 @@ Sin enlace público:
 ## Stack
 
 - Backend: PHP, Laravel, Go, Java, Python, Node.js, Directus
-- Frontend: HTML5, CSS3, Tailwind CSS, Livewire, Bootstrap, JavaScript
+- Frontend: HTML5, CSS3, Tailwind CSS, Livewire, Bootstrap, JavaScript, React
 - Móvil: Flutter, Kotlin, Swift, Java
-- Nube y DevOps: Docker, Docker Swarm, AWS, Azure, DigitalOcean, GCP, Linux, GitHub Actions, Nginx, n8n, Proxmox VE
-- Bases de datos: MySQL, PostgreSQL, MongoDB
+- Nube y DevOps: Docker, Docker Swarm, AWS, Azure, DigitalOcean, GCP, Linux, Bash, GitHub Actions, Nginx, n8n, Proxmox VE
+- Bases de datos: MySQL, PostgreSQL, SQL Server, MongoDB
+- Seguridad: OWASP, Nmap, Burp Suite, Metasploit, Wireshark
 - Asistentes de IA: Claude Code, Codex, Antigravity, GitHub Copilot
 
 ## Formación
