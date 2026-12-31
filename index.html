@@ -840,6 +840,16 @@
         </div>
       </li>
       <li>
+        <div class="index-row">
+          <span class="status"><span class="ring" aria-hidden="true"></span><span data-i18n="status.personal">uso personal</span></span>
+          <span class="index-main">
+            <span class="index-name" data-i18n="proj.agent.name">Agente de IA para finanzas personales</span>
+            <span class="index-desc" data-i18n="proj.agent">Lee correos y extractos bancarios, registra los movimientos en una base de datos y me asesora sobre mis finanzas. Hecho con flujos de n8n y código propio sobre la API de un LLM.</span>
+            <span class="index-stack">n8n · LLM API</span>
+          </span>
+        </div>
+      </li>
+      <li>
         <a class="index-row" href="https://hdl.handle.net/20.500.14329/2103" target="_blank" rel="noopener">
           <span class="status"><span class="ring" aria-hidden="true"></span><span data-i18n="status.academic">académico</span></span>
           <span class="index-main">
@@ -1030,6 +1040,7 @@
       'status.oss':     'open source',
       'status.social':  'impacto social',
       'status.academic':'académico',
+      'status.personal':'uso personal',
       'proj.arcturus':  'Framework PHP propio y open source, usado en proyectos reales en producción. Sobre él se construyeron clustersabana.com y las primeras plataformas de la Corporación Volver a la Gente.',
       'proj.cluster':   'Plataforma web para gestionar aliados empresariales, con integración a la API de SECOP para consultar licitaciones públicas y un módulo de eventos.',
       'proj.lovit':     'Sitio web corporativo y ERP a la medida para una empresa de matchmaking.',
@@ -1037,6 +1048,8 @@
       'proj.rupeza':    'Sitio web corporativo para una constructora, desplegado en un servidor Linux con Apache.',
       'proj.chatbot.name': 'Chatbot de WhatsApp: Empleo sin Barreras',
       'proj.chatbot':   'Automatización con n8n que atiende a potenciales beneficiarios, captura sus datos y los remite al operador. Pauta en Instagram segmentada por municipio.',
+      'proj.agent.name': 'Agente de IA para finanzas personales',
+      'proj.agent':     'Lee correos y extractos bancarios, registra los movimientos en una base de datos y me asesora sobre mis finanzas. Hecho con flujos de n8n y código propio sobre la API de un LLM.',
       'proj.thesis.name': 'Trabajo de grado: Universidad Pública en Kennedy',
       'proj.thesis':    'Sistematización de un modelo administrativo para la Universidad Pública en Kennedy. Recibió Mención Meritoria del Consejo Académico y está publicado en el repositorio institucional de la ETITC.',
       'exp.title':      'Experiencia',
@@ -1103,6 +1116,7 @@
       'status.oss':     'open source',
       'status.social':  'social impact',
       'status.academic':'academic',
+      'status.personal':'personal use',
       'proj.arcturus':  'My own open source PHP framework, used in real production projects. clustersabana.com and the first Corporación Volver a la Gente platforms were built on it.',
       'proj.cluster':   'Web platform to manage business partners, with SECOP API integration to look up Colombian public tenders and an events module.',
       'proj.lovit':     'Corporate website and custom ERP for a matchmaking company.',
@@ -1110,6 +1124,8 @@
       'proj.rupeza':    'Corporate website for a construction company, deployed on a Linux server with Apache.',
       'proj.chatbot.name': 'WhatsApp chatbot: Empleo sin Barreras',
       'proj.chatbot':   'n8n automation that answers prospective beneficiaries, captures their data and routes them to the operator. Instagram ads segmented by municipality.',
+      'proj.agent.name': 'Personal finance AI agent',
+      'proj.agent':     'Reads bank emails and statements, records the transactions in a database and advises me on my finances. Built with n8n workflows and my own code on top of an LLM API.',
       'proj.thesis.name': 'Degree project: Universidad Pública en Kennedy',
       'proj.thesis':    'Systematization of an administrative model for the Universidad Pública en Kennedy. Awarded a Meritorious Distinction by the Academic Council and published in the ETITC institutional repository.',
       'exp.title':      'Experience',
@@ -1237,7 +1253,8 @@
                  ['lovit', 'sitio corporativo y ERP a la medida', 'https://lovitmatchmaking.com'],
                  ['rupeza', 'sitio corporativo de una constructora', 'https://constructorarupeza.com'],
                  ['logistics', 'apps iOS/Android con escaneo PDF417'],
-                 ['empleo-sin-barreras', 'chatbot de WhatsApp con n8n']],
+                 ['empleo-sin-barreras', 'chatbot de WhatsApp con n8n'],
+                 ['agente-finanzas', 'agente de IA con n8n y la API de un LLM']],
       projectsMore: 'ver la sección de proyectos ↓',
       stack: [['backend', 'php · laravel · go · java · python · node.js'], ['móvil', 'flutter · kotlin · swift'],
               ['nube y devops', 'docker · swarm · aws · azure · digitalocean'], ['datos', 'mysql · postgresql · mongodb'],
@@ -1258,7 +1275,8 @@
                  ['lovit', 'corporate website and custom ERP', 'https://lovitmatchmaking.com'],
                  ['rupeza', 'corporate website for a builder', 'https://constructorarupeza.com'],
                  ['logistics', 'iOS/Android apps with PDF417 scanning'],
-                 ['empleo-sin-barreras', 'WhatsApp chatbot built with n8n']],
+                 ['empleo-sin-barreras', 'WhatsApp chatbot built with n8n'],
+                 ['finance-agent', 'AI agent built with n8n and an LLM API']],
       projectsMore: 'see the projects section ↓',
       stack: [['backend', 'php · laravel · go · java · python · node.js'], ['mobile', 'flutter · kotlin · swift'],
               ['cloud & devops', 'docker · swarm · aws · azure · digitalocean'], ['data', 'mysql · postgresql · mongodb'],
