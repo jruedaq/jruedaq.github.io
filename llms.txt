@@ -1,0 +1,48 @@
+# Juan David Rueda Quiroga
+
+> Ingeniero de Sistemas en Bogotá, Colombia, con más de 7 años de experiencia en software en producción. Trabaja en backend con PHP y Laravel, apps móviles con Flutter e infraestructura en la nube con Azure, AWS y DigitalOcean.
+
+El sitio es una sola página, disponible en español e inglés. Este archivo resume su contenido.
+
+## Cargos actuales
+
+- Líder Área de Sistemas, Corporación Partners Colombia (desde diciembre de 2023, por proyectos)
+- Desarrollador de Plataformas, Corporación Volver a la Gente (desde febrero de 2023)
+- Desarrollador de Software Freelance (desde octubre de 2019)
+
+## Proyectos
+
+- [Arcturus Framework](https://github.com/Oneago/arcturus-project): framework PHP propio y open source, usado en proyectos en producción
+- [Cluster Sabana](https://clustersabana.com): plataforma para gestionar aliados empresariales, con integración a la API de SECOP y módulo de eventos
+- [Lovit Matchmaking](https://lovitmatchmaking.com): sitio web corporativo y ERP a la medida
+- [Constructora Rupeza](https://constructorarupeza.com): sitio web corporativo
+- [Trabajo de grado](https://hdl.handle.net/20.500.14329/2103): sistematización de un modelo administrativo para la Universidad Pública en Kennedy, con Django y PostgreSQL. Recibió Mención Meritoria
+
+Sin enlace público:
+
+- Logistics Enterprise: apps iOS y Android con escaneo de la cédula colombiana (PDF417) y seguimiento de paquetes en tiempo real
+- Empleo sin Barreras: chatbot de WhatsApp con n8n para un proyecto de impacto social
+- Agente de IA para finanzas personales: de uso personal, hecho con n8n y código propio sobre la API de un LLM
+
+## Stack
+
+- Backend: PHP, Laravel, Go, Java, Python, Node.js, Directus
+- Frontend: HTML5, CSS3, Tailwind CSS, Livewire, Bootstrap, JavaScript
+- Móvil: Flutter, Kotlin, Swift, Java
+- Nube y DevOps: Docker, Docker Swarm, AWS, Azure, DigitalOcean, GCP, Linux, GitHub Actions, Nginx, n8n, Proxmox VE
+- Bases de datos: MySQL, PostgreSQL, MongoDB
+- Asistentes de IA: Claude Code, Codex, Antigravity, GitHub Copilot
+
+## Formación
+
+- Ingeniero de Sistemas, Escuela Tecnológica Instituto Técnico Central (ETITC), octubre de 2026, con Mención Meritoria al trabajo de grado
+- Tarjeta profesional del COPNIA como Ingeniero de Sistemas
+- Idiomas: español nativo, inglés A2
+
+## Contacto y perfiles
+
+- [Sitio web](https://juandavid.dev/)
+- [Correo](mailto:j@juandavid.dev): j@juandavid.dev
+- [LinkedIn](https://www.linkedin.com/in/jruedaq)
+- [GitHub](https://github.com/jruedaq)
+- [Platzi](https://platzi.com/@jruedaq): cursos y certificados
